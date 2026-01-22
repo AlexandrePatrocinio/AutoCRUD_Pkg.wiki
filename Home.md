@@ -23,12 +23,16 @@ dotnet build -c Release
 3. Copie a dll gerada (AutoCRUD.dll) no caminho AutoCRUD_Pkg/AutoCRUD/bin/Release/net8.0 e cole em uma pasta apropriada de seu projeto.
 
 4. Faça a referência a dll em seu arquivo .csproj como o exemplo a seguir modificando o caminho para o seu contexto:
-    <Reference Include="AutoCRUD">
-      <HintPath>.\AutoCRUD\AutoCRUD.dll</HintPath>
-    </Reference>
+
+    < Reference Include="AutoCRUD">
+
+      < HintPath>.\AutoCRUD\AutoCRUD.dll < /HintPath>
+
+    < /Reference>
 
 5. Se preferir pode fazer uma referência direta ao projeto AutoCRUD_Pkg como abaixo adaptando igualmente o caminho para o seu contexto. Este caso é mais indicado para Debug e compreensão de como funciona as extentions:
-<ProjectReference Include="..\AutoCRUD_Pkg\AutoCRUD\AutoCRUD.csproj" />
+
+< ProjectReference Include="..\AutoCRUD_Pkg\AutoCRUD\AutoCRUD.csproj" />
 
 ### Como configurar as entidades
 
