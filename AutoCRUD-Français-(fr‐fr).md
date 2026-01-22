@@ -12,23 +12,25 @@ AutoCRUD deviendra un package lorsqu'il aura atteint une plus grande maturité (
 
 1. Pour commencer, clonez le projet à l'aide de la commande :
 
-git clone https://github.com/AlexandrePatrocinio/AutoCRUD_Pkg.git
+   git clone https://github.com/AlexandrePatrocinio/AutoCRUD_Pkg.git
 
 2. Compilez ensuite le projet à l'aide de la commande :
 
-dotnet build -c Release
+   dotnet build -c Release
 
 3. Copiez la DLL générée (AutoCRUD.dll) depuis le répertoire AutoCRUD_Pkg/AutoCRUD/bin/Release/net8.0 et collez-la dans un dossier approprié de votre projet.
 
 4. Ajoutez une référence à la DLL dans votre fichier .csproj comme dans l'exemple suivant, en adaptant le chemin à votre contexte :
 
-<Reference Include="AutoCRUD">
-  <HintPath>.\AutoCRUD\AutoCRUD.dll</HintPath>
-</Reference>
+   < Reference Include="AutoCRUD">
+
+     < HintPath>.\AutoCRUD\AutoCRUD.dll< /HintPath>
+
+   < /Reference>
 
 5. Vous pouvez également créer une référence directe au projet AutoCRUD_Pkg comme indiqué ci-dessous, en adaptant le chemin à votre contexte. Ce cas est idéal pour le débogage et la compréhension du fonctionnement des extensions :
 
-<ProjectReference Include="..\AutoCRUD_Pkg\AutoCRUD\AutoCRUD.csproj" />
+   < ProjectReference Include="..\AutoCRUD_Pkg\AutoCRUD\AutoCRUD.csproj" />
 
 ### Configuration des entités
 
