@@ -1,15 +1,22 @@
 **POST http://domain.com/persons**
+
 *body*
+
 {
+
     "Alias": "Ben",
     "Name": "Bernardo Barbosa Silva",
     "Birthdate": "1991-10-09",
     "Stack": ["C#","Unity","Postgres"]
+
 }
 
 **RESPONSE http 201 Created**
+
 *body*
+
 {
+
     "id": "664ffa0e-2d4d-4516-858c-39aab60b1aa4",
     "alias": "Ben",
     "name": "Bernardo Barbosa Silva",
@@ -19,12 +26,17 @@
         "Unity",
         "Postgres"
     ]
+
 }
+
 --------------------------------------------------------------------------
 
 **POST http://domain.com/persons/batch**
+
 *body*
+
 [
+
     {
         "alias": "Ale",
         "name": "Alexandre Roberto Alcantra",
@@ -42,27 +54,38 @@
         "name": "Bruno Almeida Leite",
         "birthdate": "1990-01-13T00:00:00",
         "stack": ["F#","MAUI","CosmoDB"]
-    }    
+    }
+
 ]
 
 **RESPONSE http 201 Created**
+
 *body*
-3 /*Number of entities created*/*
+
+3 //_Number of entities created_
+
 --------------------------------------------------------------------------
 
 **PUT http://domain.com/persons**
+
 *body*
+
 {
+
     "id": "664ffa0e-2d4d-4516-858c-39aab60b1aa4",
     "alias": "Ben",
     "name": "Bernardo Barbosa Silva",
     "birthdate": "1990-10-09T00:00:00",
     "stack": ["C#","Unity","MongoDB"]
+
 }
 
 **RESPONSE http 200 OK**
+
 *body*
+
 {
+
     "id": "664ffa0e-2d4d-4516-858c-39aab60b1aa4",
     "alias": "Ben",
     "name": "Bernardo Barbosa Silva",
@@ -72,14 +95,19 @@
         "Unity",
         "MongoDB"
     ]
+
 }
+
 --------------------------------------------------------------------------
 
-**GET http://domain.com/persons?t=ale /*t = search term*/**
+**GET http://domain.com/persons?t=ale** //_t = search term_
 
 *RESPONSE http 200 OK*
+
 *body*
+
 [
+
     {
         "id": "da1f440c-b603-462b-8fc2-d5e4425719a9",
         "alias": "Ale",
@@ -102,14 +130,19 @@
             "MariaDB"
         ]
     }
+
 ]
+
 --------------------------------------------------------------------------
 
-**GET http://domain.com/persons?o=Alias&pg=2&sz=3 /*o = order by field; pg = page number; sz = page size*/**
+**GET http://domain.com/persons?o=Alias&pg=2&sz=3** //_o = order by field; pg = page number; sz = page size_
 
 *RESPONSE http 200 OK*
+
 *body*
+
 [
+
     {
         "id": "d4f7779c-8887-4b69-894a-15de363074b2",
         "alias": "Bar",
@@ -143,14 +176,19 @@
             "Oracle"
         ]
     }
+
 ]
+
 --------------------------------------------------------------------------
 
 **GET http://domain.com/persons/e68df3dd-ee28-4067-a4ea-dca421828306**
 
 *RESPONSE http 200 OK*
+
 *body*
+
 {
+
     "id": "e68df3dd-ee28-4067-a4ea-dca421828306",
     "alias": "Mia",
     "name": "Michelle Miranda Golveia",
@@ -160,14 +198,19 @@
         "node",
         "MariaDB"
     ]
+
 }
+
 --------------------------------------------------------------------------
 
 **DELETE http://domain.com/persons/e55fa387-2db1-4c01-99ac-89906c2b8cae**
 
 *RESPONSE http 200 OK*
+
 *body*
+
 {
+
     "id": "e55fa387-2db1-4c01-99ac-89906c2b8cae",
     "alias": "LMM",
     "name": "Lauro Mendonça Magalhães",
@@ -177,11 +220,15 @@
         "React",
         "Oracle"
     ]
+
 }
+
 --------------------------------------------------------------------------
 
 **GET http://domain.com/count-persons**
 
 *RESPONSE http 200 OK*
+
 *body*
+
 32
