@@ -1,0 +1,5 @@
+- Dapper Version="2.1.66"
+- Microsoft.AspNetCore.Mvc Version="2.3.0"
+- Npgsql Version="9.0.3"
+- Microsoft.Data.SqlClient Version="6.1.0"
+- System.Data.SqlClient Version="4.9.0
