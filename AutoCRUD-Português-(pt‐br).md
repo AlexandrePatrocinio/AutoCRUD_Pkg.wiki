@@ -1,7 +1,3 @@
-# AutoCRUD
-
-*Português (pt-br)
-
 Uma extensão simples para criar automaticamente um CRUD para projetos .NET usando minimal APIs no .NET 8.
 
 Ele é usado para criar endpoints para operações de criação, leitura, atualização e exclusão de uma entidade específica por meio dos métodos de extensão das classes base **WebApplicationBuilder** e **WebApplication**. Estas extensões estão disponiveis no namespace **AutoCRUD.Extensions**.
